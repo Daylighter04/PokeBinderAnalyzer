@@ -1,0 +1,22 @@
+PRIMARY = "#8B5CF6"
+PRIMARY_HOVER = "#7C3AED"
+BACKGROUND = "#0B1120"
+SIDEBAR = "#111827"
+CARD = "#1F2937"
+CARD_HOVER = "#273548"
+TEXT = "#F8FAFC"
+TEXT_SECONDARY = "#94A3B8"
+SUCCESS = "#22C55E"
+ERROR = "#EF4444"
+BORDER = "#2A3446"
+SURFACE = "#151E2E"
+SURFACE_LIGHT = "#263348"
+ACCENT_BLUE = "#38BDF8"
+WARNING = "#F59E0B"
+SHADOW = "#070B14"
+FONT = "Segoe UI"
+RADIUS = 12
+
+
+def font(size: int, weight: str = "normal") -> tuple[str, int, str]:
+    return (FONT, size, weight)

@@ -1,0 +1,5 @@
+requests>=2.31,<3
+pandas>=2.0,<4
+matplotlib>=3.7,<4
+Pillow>=10,<12
+customtkinter>=5.2,<6
